@@ -1,0 +1,50 @@
+&files
+   job_name           = 'calculix'
+   ! Optional overrides (leave blank to auto-derive from job_name):
+   dat_file           = ''
+   frd_file           = ''
+   out_frd_file       = ''
+   out_vtu_file       = ''
+   out_dat_file       = ''
+   csv_file           = 'shock_spectrum.csv'
+   ! Output & printing flags:
+   write_frd          = .true.
+   write_vtu          = .true.
+   print_summary      = .true.
+   print_eigenvectors = .false.
+   print_nrl_dat      = .true.
+/
+
+&nrl_params
+   ! Model axis mapping: 1=X, 2=Y, 3=Z for (1=FORE_AFT, 2=VERTICAL, 3=ATHWART)
+   axes        = 1, 2, 3
+   g           = 386.0d0
+   apply_min_g = .true.
+   min_shock_g = 6.0d0
+
+   ! NRL 1396 Reference & Design Parameters
+   ! Example below: Submarine, Hull, Elastic (NRL Table I)
+   ACCA        = 10.4d0
+   ACCB        = 480.0d0
+   ACCC        = 20.0d0
+   ACCD        = 0.0d0
+   ACC1        = 0.4d0
+   ACC2        = 1.0d0
+   ACC3        = 1.0d0
+
+   VELA        = 20.0d0
+   VELB        = 480.0d0
+   VELC        = 100.0d0
+   VEL1        = 0.4d0
+   VEL2        = 1.0d0
+   VEL3        = 1.0d0
+/
+
+&spectrum_params
+   use_custom_spectrum = .true.
+   spectrum_file       = 'quake0_dis_freq_ips.csv'
+   shock_dir           = 1         ! Model axis (1=X, 2=Y, 3=Z)
+   interp_type         = 'linear'   ! 'linear' or 'loglog'
+   comb_method         = 'SRSS'      ! 'NRL', 'SRSS', or 'ABS'
+   spectrum_scale      = 0.333333  ! Multiplier to convert spectrum units to in/s^2 (e.g., g -> in/s^2)
+/

@@ -1,0 +1,62 @@
+*HEADING
+RESPONSE SPECTRUM ANALYSIS (Converted to CalculiX)
+
+*NODE
+1, 0.0, 300.0, 0.0
+2, 0.0, 270.0, 0.0
+3, 0.0, 240.0, 0.0
+4, 0.0, 210.0, 0.0
+5, 0.0, 180.0, 0.0
+6, 0.0, 150.0, 0.0
+7, 0.0, 120.0, 0.0
+8, 0.0,  90.0, 0.0
+9, 0.0,  60.0, 0.0
+10, 0.0, 30.0, 0.0
+11, 0.0,  0.0, 0.0
+
+*NSET, NSET=ENDS
+1, 11
+
+*NSET, NSET=BEAM_NODES, GENERATE
+1, 10, 1
+
+*ELEMENT, TYPE=B31, ELSET=EALL
+1, 1, 2
+2, 2, 3
+3, 3, 4
+4, 4, 5
+5, 5, 6
+6, 6, 7
+7, 7, 8
+8, 8, 9
+9, 9, 10
+10, 10, 11
+
+*ELSET, ELSET=PR
+10
+
+*MATERIAL, NAME=A1
+*ELASTIC
+30.E6, 0.3
+*DENSITY
+0.000728
+
+** Beam normal (0,0,-1) orients width=1.0 along Z and height=2.0 along X (Iz = 1*2^3/12 = 0.6667)
+*BEAM SECTION, SECTION=RECT, MATERIAL=A1, ELSET=EALL
+1.0, 2.0
+0.0, 0.0, -1.0
+
+*BOUNDARY
+** Fix base node 11 completely
+11, 1, 6
+** Constrain out-of-plane DOFs (Z-disp=3, X-rot=4, Y-rot=5) on nodes 1-10 to match 2D B23 behavior
+BEAM_NODES, 3, 5
+
+*STEP, INC=100
+*FREQUENCY
+4
+*NODE FILE
+U
+*NODE PRINT, NSET=ENDS
+U
+*END STEP

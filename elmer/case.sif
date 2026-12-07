@@ -1,0 +1,113 @@
+Header
+  CHECK KEYWORDS Warn
+  Mesh DB "." "mesh"
+  Results Directory "res"
+End
+
+Simulation
+  Max Output Level = 5
+  Coordinate System = Cartesian 3D
+  Simulation Type = Steady State
+  Steady State Max Iterations = 1
+  post file = "modes.vtu"
+End
+
+Body 1
+  Name = "EALL_Main"
+  Target Bodies(1) = 1
+  Equation = 1
+  Material = 1
+End
+
+Equation 1
+  Name = "BeamEquation"
+  Active Solvers(2) = 1 2
+End
+
+Solver 1
+  Equation = "Timoshenko Beam Equations"
+  Procedure = "BeamSolver3D" "TimoshenkoSolver"
+
+  Optimize Bandwidth = Logical False
+
+  Eigen Analysis = Logical True
+  Eigen System Values = Integer 4
+  Eigen System Select = String "Smallest Magnitude"
+  Eigen System Convergence Tolerance = Real 1.0e-9
+  Eigen System Max Iterations = Integer 3000
+
+  Linear System Solver = Direct
+  Linear System Direct Method = UMFPACK
+  Nonlinear System Max Iterations = 1
+  Apply Conforming BCs = True
+End
+
+Solver 2
+  Equation = "Response Spectra"
+  Procedure = "responsespectra" "responsespectra"
+  Exec Solver = After Timestep
+
+  ! Output control
+  Output Dat File = String "elmer_modes.dat"
+  Primary Nodes = Integer 0
+  Print Eigenvectors = Logical False
+  Print Shock Displacements = Logical True
+
+  ! Custom 1D Response Spectrum (Seismic / Shock)
+  Use Custom Spectrum = Logical True
+  Spectrum File = String "quake0_dis_freq_ips.csv"
+  Shock Direction = Integer 1           ! 1 = X, 2 = Y, 3 = Z
+  Interpolation Type = String "loglog"  ! "loglog" or "linear"
+  Combination Method = String "SRSS"    ! "SRSS" or "NRL"
+  Spectrum Scale = Real 1.0
+
+  ! NRL 1396 Parameters (used when Use Custom Spectrum = Logical False)
+  ACCA = Real 10.4
+  ACCB = Real 480.0
+  ACCC = Real 20.0
+  ACCD = Real 0.0
+  ACC1 = Real 0.4
+  ACC2 = Real 1.0
+  ACC3 = Real 1.0
+  VELA = Real 20.0
+  VELB = Real 480.0
+  VELC = Real 100.0
+  VEL1 = Real 0.4
+  VEL2 = Real 1.0
+  VEL3 = Real 1.0
+  Gravity Acceleration = Real 386.0
+  Min Design Acceleration = Real 2316.0
+  Mass To Weight Factor = Real 386.0
+End
+
+Material 1
+  Name = "A1"
+  Youngs Modulus = 30.0e6
+  Shear Modulus = Real 11538462
+  Poisson Ratio = 0.3
+  Density = 0.000728
+  Cross Section Area = 2.0
+  Second Moment of Area 2 = 0.166667
+  Second Moment of Area 3 = 0.666667
+  Torsional Constant = 0.457333
+  Director(3) = 0.0 0.0 1.0
+End
+
+Boundary Condition 1
+  Name = "planer"
+  Target Nodes(10) = 1 2 3 4 5 6 7 8 9 10 
+  U 3 = Real 0.0
+  Theta 1 = Real 0.0
+  Theta 2 = Real 0.0
+End
+
+Boundary Condition 2
+  Name = "Fixed_Node_11"
+  Target Nodes(1) = 11
+  U 1 = Real 0.0
+  U 2 = Real 0.0
+  U 3 = Real 0.0
+  Theta 1 = Real 0.0
+  Theta 2 = Real 0.0
+  Theta 3 = Real 0.0
+End

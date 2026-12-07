@@ -1,0 +1,552 @@
+
+
+
+
+                    TOTAL MASS OF MODEL
+
+                      0.4368000    
+
+
+                    LOCATION OF THE CENTER OF MASS OF THE MODEL
+
+                       0.000000           150.0000    
+
+
+                    MOMENT OF INERTIA ABOUT THE ORIGIN
+                           I(ZZ)
+
+                       13104.00    
+
+
+                    PRODUCT OF INERTIA ABOUT THE ORIGIN
+                           I(XY)
+
+                       0.000000    
+
+
+                    MOMENT OF INERTIA ABOUT THE CENTER OF MASS
+                           I(ZZ)
+
+                       3276.000    
+
+
+                    PRODUCT OF INERTIA ABOUT THE CENTER OF MASS
+                           I(XY)
+
+                       0.000000    
+  
+                   M E M O R Y   E S T I M A T E
+  
+ PROCESS      FLOATING PT       MINIMUM MEMORY        MEMORY TO
+              OPERATIONS           REQUIRED          MINIMIZE I/O
+             PER ITERATION           (MB)               (MB)
+  
+     1          2.38E+03               21                 27
+  
+ NOTE:
+      (1) SINCE ABAQUS DOES NOT PRE-ALLOCATE MEMORY AND ONLY ALLOCATES MEMORY AS NEEDED DURING THE ANALYSIS,
+          THE MEMORY REQUIREMENT PRINTED HERE CAN ONLY BE VIEWED AS A GENERAL GUIDELINE BASED ON THE BEST
+          KNOWLEDGE AVAILABLE AT THE BEGINNING OF A STEP BEFORE THE SOLUTION PROCESS HAS BEGUN.
+      (2) THE ESTIMATE IS NORMALLY UPDATED AT THE BEGINNING OF EVERY STEP. IT IS THE MAXIMUM VALUE OF THE
+          ESTIMATE FROM THE CURRENT STEP TO THE LAST STEP OF THE ANALYSIS, WITH UNSYMMETRIC SOLUTION TAKEN
+          INTO ACCOUNT IF APPLICABLE. 
+      (3) SINCE THE ESTIMATE IS BASED ON THE ACTIVE DEGREES OF FREEDOM IN THE FIRST ITERATION OF THE 
+          CURRENT STEP, THE MEMORY ESTIMATE MIGHT BE SIGNIFICANTLY DIFFERENT THAN ACTUAL USAGE FOR 
+          PROBLEMS WITH SUBSTANTIAL CHANGES IN ACTIVE DEGREES OF FREEDOM BETWEEN STEPS (OR EVEN WITHIN
+          THE SAME STEP). EXAMPLES ARE: PROBLEMS WITH SIGNIFICANT CONTACT CHANGES, PROBLEMS WITH MODEL
+          CHANGE, PROBLEMS WITH BOTH STATIC STEP AND STEADY STATE DYNAMIC PROCEDURES WHERE ACOUSTIC 
+          ELEMENTS WILL ONLY BE ACTIVATED IN THE STEADY STATE DYNAMIC STEPS.
+      (4) FOR MULTI-PROCESS EXECUTION, THE ESTIMATED VALUE OF FLOATING POINT OPERATIONS FOR EACH PROCESS
+          IS BASED ON AN INITIAL SCHEDULING OF OPERATIONS AND MIGHT NOT REFLECT THE ACTUAL FLOATING 
+          POINT OPERATIONS COMPLETED ON EACH PROCESS. OPERATIONS ARE DYNAMICALLY BALANCED DURING EXECUTION, 
+          SO THE ACTUAL BALANCE OF OPERATIONS BETWEEN PROCESSES IS EXPECTED TO BE BETTER THAN THE ESTIMATE
+          PRINTED HERE.
+      (5) THE UPPER LIMIT OF MEMORY THAT CAN BE ALLOCATED BY ABAQUS WILL IN GENERAL DEPEND ON THE VALUE OF
+          THE "MEMORY" PARAMETER AND THE AMOUNT OF PHYSICAL MEMORY AVAILABLE ON THE MACHINE. PLEASE SEE
+          THE "ABAQUS ANALYSIS USER'S MANUAL" FOR MORE DETAILS. THE ACTUAL USAGE OF MEMORY AND OF DISK
+          SPACE FOR SCRATCH DATA WILL DEPEND ON THIS UPPER LIMIT AS WELL AS THE MEMORY REQUIRED TO MINIMIZE
+          I/O. IF THE MEMORY UPPER LIMIT IS GREATER THAN THE MEMORY REQUIRED TO MINIMIZE I/O, THEN THE ACTUAL
+          MEMORY USAGE WILL BE CLOSE TO THE ESTIMATED "MEMORY TO MINIMIZE I/O" VALUE, AND THE SCRATCH DISK
+          USAGE WILL BE CLOSE-TO-ZERO; OTHERWISE, THE ACTUAL MEMORY USED WILL BE CLOSE TO THE PREVIOUSLY
+          MENTIONED MEMORY LIMIT, AND THE SCRATCH DISK USAGE WILL BE ROUGHLY PROPORTIONAL TO THE DIFFERENCE
+          BETWEEN THE ESTIMATED "MEMORY TO MINIMIZE I/O" AND THE MEMORY UPPER LIMIT. HOWEVER ACCURATE
+          ESTIMATE OF THE SCRATCH DISK SPACE IS NOT POSSIBLE.
+      (6) USING "*RESTART, WRITE" CAN GENERATE A LARGE AMOUNT OF DATA WRITTEN IN THE WORK DIRECTORY.
+
+
+                              E I G E N V A L U E    O U T P U T     
+
+ MODE NO      EIGENVALUE              FREQUENCY         GENERALIZED MASS   COMPOSITE MODAL DAMPING            
+                             (RAD/TIME)   (CYCLES/TIME)
+
+
+       1       20.965         4.5787        0.72872        0.10920         0.0000    
+       2       823.41         28.695         4.5670        0.10919         0.0000    
+       3       6458.6         80.365         12.791        0.10909         0.0000    
+       4       24836.         157.60         25.082        0.10880         0.0000    
+
+
+          P A R T I C I P A T I O N   F A C T O R S
+
+ MODE NO    X-COMPONENT    Y-COMPONENT    Z-COMPONENT    X-ROTATION     Y-ROTATION     Z-ROTATION 
+
+       1       1.5660        4.97080E-17     0.0000         0.0000         0.0000        -341.30    
+       2     -0.86793       -1.02254E-16     0.0000         0.0000         0.0000         54.464    
+       3      0.50910       -3.08680E-13     0.0000         0.0000         0.0000        -19.460    
+       4     -0.36444        6.00249E-11     0.0000         0.0000         0.0000         9.9437    
+
+
+                    E F F E C T I V E   M A S S
+
+ MODE NO    X-COMPONENT    Y-COMPONENT    Z-COMPONENT    X-ROTATION     Y-ROTATION     Z-ROTATION 
+
+       1      0.26779        2.69820E-34     0.0000         0.0000         0.0000         12720.    
+       2      8.22495E-02    1.14163E-33     0.0000         0.0000         0.0000         323.88    
+       3      2.82744E-02    1.03945E-26     0.0000         0.0000         0.0000         41.310    
+       4      1.44502E-02    3.91988E-22     0.0000         0.0000         0.0000         10.757    
+
+ TOTAL        0.39277        3.91998E-22     0.0000         0.0000         0.0000         13096.    
+
+
+
+
+                    E I G E N V A L U E    N U M B E R     1
+  
+  
+  
+  
+                                       N O D E   O U T P U T
+  
+  
+  
+  
+   THE FOLLOWING TABLE IS PRINTED FOR ALL NODES
+  
+       NODE FOOT-  U1             U2             UR3          
+            NOTE
+  
+         1      1.0000000E+00  2.4262889E-17 -4.5883516E-03 
+         2      8.6239954E-01  2.3204775E-17 -4.5817200E-03 
+         3      7.2547769E-01  2.1343555E-17 -4.5371881E-03 
+         4      5.9087630E-01  1.8029252E-17 -4.4220392E-03 
+         5      4.6113455E-01  1.4355901E-17 -4.2091511E-03 
+         6      3.3952311E-01  1.2514437E-17 -3.8768482E-03 
+         7      2.2988437E-01  9.8815592E-18 -3.4086336E-03 
+         8      1.3648294E-01  6.4748752E-18 -2.7927753E-03 
+         9      6.3870931E-02  3.5709217E-18 -2.0217245E-03 
+        10      1.6773500E-02  2.4448355E-18 -1.0913533E-03 
+
+ MAXIMUM          1.000      2.4263E-17   0.000    
+ AT NODE                 1           1          11
+
+ MINIMUM          0.000       0.000     -4.5884E-03
+ AT NODE                11          11           1
+
+
+
+
+                    E I G E N V A L U E    N U M B E R     2
+  
+  
+  
+  
+                                       N O D E   O U T P U T
+  
+  
+  
+  
+   THE FOLLOWING TABLE IS PRINTED FOR ALL NODES
+  
+       NODE FOOT-  U1             U2             UR3          
+            NOTE
+  
+         1      1.0000000E+00 -3.7504647E-16 -1.5935941E-02 
+         2      5.2375145E-01 -3.2065494E-16 -1.5698428E-02 
+         3      7.0035350E-02 -2.0413582E-16 -1.4292127E-02 
+         4     -3.1705235E-01 -4.7640979E-17 -1.1236450E-02 
+         5     -5.8947642E-01  9.8981210E-17 -6.7313257E-03 
+         6     -7.1366617E-01  9.7062729E-17 -1.5104679E-03 
+         7     -6.8346963E-01  8.3851185E-17  3.3714068E-03 
+         8     -5.2613296E-01  1.0914514E-16  6.7835072E-03 
+         9     -3.0105497E-01  9.5322048E-17  7.7468251E-03 
+        10     -9.2629264E-02  2.4744844E-17  5.5918663E-03 
+
+ MAXIMUM          1.000      1.0915E-16  7.7468E-03
+ AT NODE                 1           8           9
+
+ MINIMUM        -0.7137     -3.7505E-16 -1.5936E-02
+ AT NODE                 6           1           1
+
+
+
+
+                    E I G E N V A L U E    N U M B E R     3
+  
+  
+  
+  
+                                       N O D E   O U T P U T
+  
+  
+  
+  
+   THE FOLLOWING TABLE IS PRINTED FOR ALL NODES
+  
+       NODE FOOT-  U1             U2             UR3          
+            NOTE
+  
+         1      1.0000000E+00 -4.7206811E-14 -2.6162699E-02 
+         2      2.2849678E-01 -5.6591234E-14 -2.4461774E-02 
+         3     -3.9488566E-01 -7.9351528E-14 -1.5784638E-02 
+         4     -6.5743126E-01 -1.0482269E-13 -1.1890243E-03 
+         5     -4.7376138E-01 -1.2060312E-13  1.2637652E-02 
+         6      1.9697917E-02 -1.1722896E-13  1.8506825E-02 
+         7      5.2593610E-01 -1.0164830E-13  1.3532971E-02 
+         8      7.5624749E-01 -8.1387935E-14  1.1834224E-03 
+         9      6.0450922E-01 -5.5952343E-14 -1.0393906E-02 
+        10      2.2806886E-01 -2.7483468E-14 -1.2551875E-02 
+
+ MAXIMUM          1.000       0.000      1.8507E-02
+ AT NODE                 1          11           6
+
+ MINIMUM        -0.6574     -1.2060E-13 -2.6163E-02
+ AT NODE                 4           5           1
+
+
+
+
+                    E I G E N V A L U E    N U M B E R     4
+  
+  
+  
+  
+                                       N O D E   O U T P U T
+  
+  
+  
+  
+   THE FOLLOWING TABLE IS PRINTED FOR ALL NODES
+  
+       NODE FOOT-  U1             U2             UR3          
+            NOTE
+  
+         1      1.0000000E+00  8.5895500E-12 -3.6658131E-02 
+         2     -5.2132731E-02  1.0330687E-11 -3.0753342E-02 
+         3     -6.4309417E-01  1.4503590E-11 -6.0860631E-03 
+         4     -3.9734174E-01  1.9316910E-11  2.0285647E-02 
+         5      3.2659317E-01  2.2531704E-11  2.2842041E-02 
+         6      7.0717014E-01  2.2390238E-11 -1.5280333E-04 
+         7      3.1552645E-01  2.0219229E-11 -2.3345341E-02 
+         8     -4.3394562E-01  1.7053591E-11 -2.1653092E-02 
+         9     -7.5384512E-01  1.2275480E-11  2.0204011E-03 
+        10     -3.8501884E-01  6.0965590E-12  1.8546171E-02 
+
+ MAXIMUM          1.000      2.2532E-11  2.2842E-02
+ AT NODE                 1           5           5
+
+ MINIMUM        -0.7538       0.000     -3.6658E-02
+ AT NODE                 9          11           1
+1
+
+   Abaqus Learning Edition 2025                                  Date 04-Dec-2026   Time 02:25:10
+   
+
+     RESPONSE SPECTRUM ANALYSIS                                                                STEP    2  INCREMENT    1
+                                                                                          TIME COMPLETED IN THIS STEP   0.00    
+
+
+                        S T E P       2     R E S P O N S E   S P E C T R U M
+
+
+                                                                                          
+
+
+                        MODES ARE ADDED ACCORDING TO    SRSS
+                        COMPONENTS ADDED ACCORDING TO   SRSS     
+
+                        RIGID RESPONSE IS NOT INCLUDED    
+
+     NAME OF SPECTRUM         RESPD                                                                           
+     DIRECTION OF EXCITATION    1.00      0.00      0.00    
+     SCALE FACTOR               1.00    
+
+     THIS IS A LINEAR PERTURBATION STEP.
+     ALL LOADS ARE DEFINED AS CHANGE IN LOAD TO THE REFERENCE STATE
+  
+                   M E M O R Y   E S T I M A T E
+  
+ PROCESS      FLOATING PT       MINIMUM MEMORY        MEMORY TO
+              OPERATIONS           REQUIRED          MINIMIZE I/O
+             PER ITERATION           (MB)               (MB)
+  
+     1          0.00E+00               20                 20
+  
+ NOTE:
+      (1) SINCE ABAQUS DOES NOT PRE-ALLOCATE MEMORY AND ONLY ALLOCATES MEMORY AS NEEDED DURING THE ANALYSIS,
+          THE MEMORY REQUIREMENT PRINTED HERE CAN ONLY BE VIEWED AS A GENERAL GUIDELINE BASED ON THE BEST
+          KNOWLEDGE AVAILABLE AT THE BEGINNING OF A STEP BEFORE THE SOLUTION PROCESS HAS BEGUN.
+      (2) THE ESTIMATE IS NORMALLY UPDATED AT THE BEGINNING OF EVERY STEP. IT IS THE MAXIMUM VALUE OF THE
+          ESTIMATE FROM THE CURRENT STEP TO THE LAST STEP OF THE ANALYSIS, WITH UNSYMMETRIC SOLUTION TAKEN
+          INTO ACCOUNT IF APPLICABLE. 
+      (3) SINCE THE ESTIMATE IS BASED ON THE ACTIVE DEGREES OF FREEDOM IN THE FIRST ITERATION OF THE 
+          CURRENT STEP, THE MEMORY ESTIMATE MIGHT BE SIGNIFICANTLY DIFFERENT THAN ACTUAL USAGE FOR 
+          PROBLEMS WITH SUBSTANTIAL CHANGES IN ACTIVE DEGREES OF FREEDOM BETWEEN STEPS (OR EVEN WITHIN
+          THE SAME STEP). EXAMPLES ARE: PROBLEMS WITH SIGNIFICANT CONTACT CHANGES, PROBLEMS WITH MODEL
+          CHANGE, PROBLEMS WITH BOTH STATIC STEP AND STEADY STATE DYNAMIC PROCEDURES WHERE ACOUSTIC 
+          ELEMENTS WILL ONLY BE ACTIVATED IN THE STEADY STATE DYNAMIC STEPS.
+      (4) FOR MULTI-PROCESS EXECUTION, THE ESTIMATED VALUE OF FLOATING POINT OPERATIONS FOR EACH PROCESS
+          IS BASED ON AN INITIAL SCHEDULING OF OPERATIONS AND MIGHT NOT REFLECT THE ACTUAL FLOATING 
+          POINT OPERATIONS COMPLETED ON EACH PROCESS. OPERATIONS ARE DYNAMICALLY BALANCED DURING EXECUTION, 
+          SO THE ACTUAL BALANCE OF OPERATIONS BETWEEN PROCESSES IS EXPECTED TO BE BETTER THAN THE ESTIMATE
+          PRINTED HERE.
+      (5) THE UPPER LIMIT OF MEMORY THAT CAN BE ALLOCATED BY ABAQUS WILL IN GENERAL DEPEND ON THE VALUE OF
+          THE "MEMORY" PARAMETER AND THE AMOUNT OF PHYSICAL MEMORY AVAILABLE ON THE MACHINE. PLEASE SEE
+          THE "ABAQUS ANALYSIS USER'S MANUAL" FOR MORE DETAILS. THE ACTUAL USAGE OF MEMORY AND OF DISK
+          SPACE FOR SCRATCH DATA WILL DEPEND ON THIS UPPER LIMIT AS WELL AS THE MEMORY REQUIRED TO MINIMIZE
+          I/O. IF THE MEMORY UPPER LIMIT IS GREATER THAN THE MEMORY REQUIRED TO MINIMIZE I/O, THEN THE ACTUAL
+          MEMORY USAGE WILL BE CLOSE TO THE ESTIMATED "MEMORY TO MINIMIZE I/O" VALUE, AND THE SCRATCH DISK
+          USAGE WILL BE CLOSE-TO-ZERO; OTHERWISE, THE ACTUAL MEMORY USED WILL BE CLOSE TO THE PREVIOUSLY
+          MENTIONED MEMORY LIMIT, AND THE SCRATCH DISK USAGE WILL BE ROUGHLY PROPORTIONAL TO THE DIFFERENCE
+          BETWEEN THE ESTIMATED "MEMORY TO MINIMIZE I/O" AND THE MEMORY UPPER LIMIT. HOWEVER ACCURATE
+          ESTIMATE OF THE SCRATCH DISK SPACE IS NOT POSSIBLE.
+      (6) USING "*RESTART, WRITE" CAN GENERATE A LARGE AMOUNT OF DATA WRITTEN IN THE WORK DIRECTORY.
+
+
+
+                                                  E L E M E N T   O U T P U T
+
+
+
+
+
+   THE FOLLOWING TABLE IS PRINTED AT THE INTEGRATION POINTS FOR ELEMENT TYPE B23 AND ELEMENT SET PR
+
+    ELEMENT  PT SEC FOOT-   S11         E11         
+                 PT NOTE 
+
+          10   1  1       201.4      6.7141E-06
+          10   1  5       201.4      6.7141E-06
+          10   2  1       222.8      7.4269E-06
+          10   2  5       222.8      7.4269E-06
+          10   3  1       246.7      8.2246E-06
+          10   3  5       246.7      8.2246E-06
+
+ MAXIMUM                 246.7      8.2246E-06                                                                                    
+ ELEMENT                       10          10                                                                                     
+
+ MINIMUM                 201.4      6.7141E-06                                                                                    
+ ELEMENT                       10          10                                                                                     
+  
+  
+  
+  
+                                       N O D E   O U T P U T
+  
+  
+  
+  
+   THE FOLLOWING TABLE IS PRINTED FOR ALL NODES
+  
+       NODE FOOT-  U1             U2             UR3          
+            NOTE
+  
+         1      1.8418783E-01  6.2744264E-15  8.8327510E-04 
+         2      1.5844586E-01  7.5462633E-15  8.8047524E-04 
+         3      1.3311342E-01  1.0594437E-14  8.6442770E-04 
+         4      1.0854366E-01  1.4110365E-14  8.3104133E-04 
+         5      8.5137717E-02  1.6458556E-14  7.8077638E-04 
+         6      6.3327455E-02  1.6355052E-14  7.1382220E-04 
+         7      4.3593943E-02  1.4768966E-14  6.2921470E-04 
+         8      2.6509354E-02  1.2456394E-14  5.2395744E-04 
+         9      1.2804848E-02  8.9661860E-15  3.9222483E-04 
+        10      3.4925424E-03  4.4529970E-15  2.2280598E-04 
+
+ MAXIMUM         0.1842      1.6459E-14  8.8328E-04
+ AT NODE                 1           5           1
+
+ MINIMUM          0.000       0.000       0.000    
+ AT NODE                11          11          11
+  
+  
+  
+   THE FOLLOWING TABLE IS PRINTED FOR ALL NODES
+  
+       NODE FOOT-  V1             V2             VR3            A1             A2             AR3          
+            NOTE
+  
+         1      9.9302347E-01  9.8863495E-13  1.1188255E-02  2.9777430E+01  1.5579658E-10  8.6001348E-01 
+         2      7.6513836E-01  1.1890348E-12  1.0646605E-02  8.8669721E+00  1.8737715E-10  7.5862035E-01 
+         3      6.2197975E-01  1.6693246E-12  8.4948637E-03  1.4226861E+01  2.6306492E-10  3.7417372E-01 
+         4      5.4252689E-01  2.2233226E-12  6.7695595E-03  1.5311748E+01  3.5036844E-10  3.9749787E-01 
+         5      4.8709084E-01  2.5933319E-12  6.1705013E-03  1.3466817E+01  4.0867789E-10  4.8872261E-01 
+         6      4.4145045E-01  2.5770427E-12  5.5419971E-03  1.5949124E+01  4.0611172E-10  3.5692387E-01 
+         7      3.9050481E-01  2.3271560E-12  5.3196780E-03  1.4718488E+01  3.6673376E-10  4.9921329E-01 
+         8      3.2635269E-01  1.9627926E-12  4.6315617E-03  1.7937067E+01  3.0931539E-10  4.0351744E-01 
+         9      2.2442914E-01  1.4128471E-12  4.6608799E-03  1.8382828E+01  2.2265050E-10  2.2750795E-01 
+        10      8.3328198E-02  7.0168313E-13  4.5811960E-03  8.3370284E+00  1.1057829E-10  4.2058092E-01 
+
+ MAXIMUM         0.9930      2.5933E-12  1.1188E-02   29.78      4.0868E-10  0.8600    
+ AT NODE                 1           5           1           1           5           1
+
+ MINIMUM          0.000       0.000       0.000       0.000       0.000       0.000    
+ AT NODE                11          11          11          11          11          11
+1
+
+   Abaqus Learning Edition 2025                                  Date 04-Dec-2026   Time 02:25:10
+   
+
+     RESPONSE SPECTRUM ANALYSIS                                                                STEP    3  INCREMENT    1
+                                                                                          TIME COMPLETED IN THIS STEP   0.00    
+
+
+                        S T E P       3     R E S P O N S E   S P E C T R U M
+
+
+                                                                                          
+
+
+                        MODES ARE ADDED ACCORDING TO    SRSS
+                        COMPONENTS ADDED ACCORDING TO   SRSS     
+
+                        RIGID RESPONSE IS NOT INCLUDED    
+
+     NAME OF SPECTRUM         RESPV                                                                           
+     DIRECTION OF EXCITATION    1.00      0.00      0.00    
+     SCALE FACTOR               1.00    
+
+     THIS IS A LINEAR PERTURBATION STEP.
+     ALL LOADS ARE DEFINED AS CHANGE IN LOAD TO THE REFERENCE STATE
+  
+                   M E M O R Y   E S T I M A T E
+  
+ PROCESS      FLOATING PT       MINIMUM MEMORY        MEMORY TO
+              OPERATIONS           REQUIRED          MINIMIZE I/O
+             PER ITERATION           (MB)               (MB)
+  
+     1          0.00E+00               20                 20
+  
+ NOTE:
+      (1) SINCE ABAQUS DOES NOT PRE-ALLOCATE MEMORY AND ONLY ALLOCATES MEMORY AS NEEDED DURING THE ANALYSIS,
+          THE MEMORY REQUIREMENT PRINTED HERE CAN ONLY BE VIEWED AS A GENERAL GUIDELINE BASED ON THE BEST
+          KNOWLEDGE AVAILABLE AT THE BEGINNING OF A STEP BEFORE THE SOLUTION PROCESS HAS BEGUN.
+      (2) THE ESTIMATE IS NORMALLY UPDATED AT THE BEGINNING OF EVERY STEP. IT IS THE MAXIMUM VALUE OF THE
+          ESTIMATE FROM THE CURRENT STEP TO THE LAST STEP OF THE ANALYSIS, WITH UNSYMMETRIC SOLUTION TAKEN
+          INTO ACCOUNT IF APPLICABLE. 
+      (3) SINCE THE ESTIMATE IS BASED ON THE ACTIVE DEGREES OF FREEDOM IN THE FIRST ITERATION OF THE 
+          CURRENT STEP, THE MEMORY ESTIMATE MIGHT BE SIGNIFICANTLY DIFFERENT THAN ACTUAL USAGE FOR 
+          PROBLEMS WITH SUBSTANTIAL CHANGES IN ACTIVE DEGREES OF FREEDOM BETWEEN STEPS (OR EVEN WITHIN
+          THE SAME STEP). EXAMPLES ARE: PROBLEMS WITH SIGNIFICANT CONTACT CHANGES, PROBLEMS WITH MODEL
+          CHANGE, PROBLEMS WITH BOTH STATIC STEP AND STEADY STATE DYNAMIC PROCEDURES WHERE ACOUSTIC 
+          ELEMENTS WILL ONLY BE ACTIVATED IN THE STEADY STATE DYNAMIC STEPS.
+      (4) FOR MULTI-PROCESS EXECUTION, THE ESTIMATED VALUE OF FLOATING POINT OPERATIONS FOR EACH PROCESS
+          IS BASED ON AN INITIAL SCHEDULING OF OPERATIONS AND MIGHT NOT REFLECT THE ACTUAL FLOATING 
+          POINT OPERATIONS COMPLETED ON EACH PROCESS. OPERATIONS ARE DYNAMICALLY BALANCED DURING EXECUTION, 
+          SO THE ACTUAL BALANCE OF OPERATIONS BETWEEN PROCESSES IS EXPECTED TO BE BETTER THAN THE ESTIMATE
+          PRINTED HERE.
+      (5) THE UPPER LIMIT OF MEMORY THAT CAN BE ALLOCATED BY ABAQUS WILL IN GENERAL DEPEND ON THE VALUE OF
+          THE "MEMORY" PARAMETER AND THE AMOUNT OF PHYSICAL MEMORY AVAILABLE ON THE MACHINE. PLEASE SEE
+          THE "ABAQUS ANALYSIS USER'S MANUAL" FOR MORE DETAILS. THE ACTUAL USAGE OF MEMORY AND OF DISK
+          SPACE FOR SCRATCH DATA WILL DEPEND ON THIS UPPER LIMIT AS WELL AS THE MEMORY REQUIRED TO MINIMIZE
+          I/O. IF THE MEMORY UPPER LIMIT IS GREATER THAN THE MEMORY REQUIRED TO MINIMIZE I/O, THEN THE ACTUAL
+          MEMORY USAGE WILL BE CLOSE TO THE ESTIMATED "MEMORY TO MINIMIZE I/O" VALUE, AND THE SCRATCH DISK
+          USAGE WILL BE CLOSE-TO-ZERO; OTHERWISE, THE ACTUAL MEMORY USED WILL BE CLOSE TO THE PREVIOUSLY
+          MENTIONED MEMORY LIMIT, AND THE SCRATCH DISK USAGE WILL BE ROUGHLY PROPORTIONAL TO THE DIFFERENCE
+          BETWEEN THE ESTIMATED "MEMORY TO MINIMIZE I/O" AND THE MEMORY UPPER LIMIT. HOWEVER ACCURATE
+          ESTIMATE OF THE SCRATCH DISK SPACE IS NOT POSSIBLE.
+      (6) USING "*RESTART, WRITE" CAN GENERATE A LARGE AMOUNT OF DATA WRITTEN IN THE WORK DIRECTORY.
+
+
+
+                                                  E L E M E N T   O U T P U T
+
+
+
+
+
+   THE FOLLOWING TABLE IS PRINTED AT THE INTEGRATION POINTS FOR ELEMENT TYPE B23 AND ELEMENT SET PR
+
+    ELEMENT  PT SEC FOOT-   S11         E11         
+                 PT NOTE 
+
+          10   1  1       201.4      6.7140E-06
+          10   1  5       201.4      6.7140E-06
+          10   2  1       222.8      7.4266E-06
+          10   2  5       222.8      7.4266E-06
+          10   3  1       246.7      8.2242E-06
+          10   3  5       246.7      8.2242E-06
+
+ MAXIMUM                 246.7      8.2242E-06                                                                                    
+ ELEMENT                       10          10                                                                                     
+
+ MINIMUM                 201.4      6.7140E-06                                                                                    
+ ELEMENT                       10          10                                                                                     
+  
+  
+  
+  
+                                       N O D E   O U T P U T
+  
+  
+  
+  
+   THE FOLLOWING TABLE IS PRINTED FOR ALL NODES
+  
+       NODE FOOT-  U1             U2             UR3          
+            NOTE
+  
+         1      1.8418371E-01  6.2541211E-15  8.8325432E-04 
+         2      1.5844231E-01  7.5218421E-15  8.8045524E-04 
+         3      1.3311042E-01  1.0560151E-14  8.6440957E-04 
+         4      1.0854123E-01  1.4064700E-14  8.3102268E-04 
+         5      8.5135824E-02  1.6405292E-14  7.8075801E-04 
+         6      6.3326064E-02  1.6302122E-14  7.1380616E-04 
+         7      4.3593022E-02  1.4721167E-14  6.2919917E-04 
+         8      2.6508807E-02  1.2416078E-14  5.2394464E-04 
+         9      1.2804525E-02  8.9371652E-15  3.9221688E-04 
+        10      3.4924054E-03  4.4385839E-15  2.2279915E-04 
+
+ MAXIMUM         0.1842      1.6405E-14  8.8325E-04
+ AT NODE                 1           5           1
+
+ MINIMUM          0.000       0.000       0.000    
+ AT NODE                11          11          11
+  
+  
+  
+   THE FOLLOWING TABLE IS PRINTED FOR ALL NODES
+  
+       NODE FOOT-  V1             V2             VR3            A1             A2             AR3          
+            NOTE
+  
+         1      9.9296311E-01  9.8543436E-13  1.1183000E-02  2.9741391E+01  1.5529215E-10  8.5834318E-01 
+         2      7.6512274E-01  1.1851854E-12  1.0642696E-02  8.8665693E+00  1.8677048E-10  7.5728645E-01 
+         3      6.2193751E-01  1.6639203E-12  8.4946014E-03  1.4195804E+01  2.6221319E-10  3.7406259E-01 
+         4      5.4250315E-01  2.2161249E-12  6.7669123E-03  1.5300522E+01  3.4923405E-10  3.9639542E-01 
+         5      4.8707399E-01  2.5849363E-12  6.1667996E-03  1.3458241E+01  4.0735472E-10  4.8758308E-01 
+         6      4.4139794E-01  2.5686997E-12  5.5418694E-03  1.5915745E+01  4.0479684E-10  3.5691530E-01 
+         7      3.9049092E-01  2.3196219E-12  5.3152079E-03  1.4711129E+01  3.6554638E-10  4.9804771E-01 
+         8      3.2632478E-01  1.9564381E-12  4.6271992E-03  1.7925618E+01  3.0831391E-10  4.0227989E-01 
+         9      2.2431823E-01  1.4082730E-12  4.6607983E-03  1.8349748E+01  2.2192962E-10  2.2748469E-01 
+        10      8.3251095E-02  6.9941141E-13  4.5779297E-03  8.3180430E+00  1.1022027E-10  4.1970702E-01 
+
+ MAXIMUM         0.9930      2.5849E-12  1.1183E-02   29.74      4.0735E-10  0.8583    
+ AT NODE                 1           5           1           1           5           1
+
+ MINIMUM          0.000       0.000       0.000       0.000       0.000       0.000    
+ AT NODE                11          11          11          11          11          11
+
+
+          THE ANALYSIS HAS BEEN COMPLETED
+
+
+
+                              ANALYSIS COMPLETE
+                              WITH      9 WARNING MESSAGES ON THE DAT FILE
+
+
+
+     JOB TIME SUMMARY
+       USER TIME (SEC)      =      0.0    
+       SYSTEM TIME (SEC)    =     0.20    
+       TOTAL CPU TIME (SEC) =     0.20    
+       WALLCLOCK TIME (SEC) =            5
